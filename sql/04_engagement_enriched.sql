@@ -9,6 +9,7 @@ SELECT
 FROM (
   SELECT *, LOWER(REGEXP_REPLACE(base_title, r'[^\p{L}\p{N}]', '')) AS match_key
   FROM netflix.engagement_typed
+  WHERE type = 'film'
 ) e
 LEFT JOIN netflix.tmdb_lookup l
   ON e.type = l.type AND e.match_key = l.match_key;
