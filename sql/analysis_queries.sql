@@ -1,5 +1,4 @@
 -- QUERY 1, Viewing Concentration
-
 WITH t AS (
   SELECT title, SUM(views) AS v
   FROM netflix.engagement_enriched
@@ -18,7 +17,6 @@ SELECT COUNT(*) AS total_titles,
 FROM r;
 
 -- QUERY 2, Over-Index Ratio
-
 WITH g AS (
   SELECT type, primary_genre AS genre,
          COUNT(*) AS titles,
@@ -42,7 +40,6 @@ WHERE titles >= 30
 ORDER BY type, over_index DESC;
 
 -- QUERY 3, Segementation
-
 SELECT
   CASE
     WHEN release_date IS NULL THEN '3 Licensed (no Netflix date)'
