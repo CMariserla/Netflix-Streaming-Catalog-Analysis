@@ -25,3 +25,6 @@ Solution: Add fewer, higher-quality titles in genres that over-deliver, rather t
 **Caveats:** The analysis covers films only. Titles with a matched TMDB genre account for about 95% of 2026H1 film views, so genre findings cover matched titles only; unmatched titles remain in the concentration analysis. Licensed titles are inferred from a missing release date in the engagement data. The new-title performance factor (70% to 100% of the typical Adventure title) and the cannibalization rate (30% to 70% of new views taken from other titles) are assumptions, not measured values. Lift estimates are scenarios, not forecasts, and rest on only two half-years of data.
 
 **Scope:** Film titles; recommendation based on 2026H1 data, with 2025H2 used for comparison.
+
+<img width="991" height="368" alt="image" src="https://github.com/user-attachments/assets/f877f594-1cc6-4f94-a3ee-4ef02e383f49" />
+Google Sheets 'model', for reference
